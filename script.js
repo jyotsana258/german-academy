@@ -24,7 +24,7 @@ document.getElementById("year").textContent =
 
 // Replace this with your cousin's WhatsApp number.
 // Include country code without + or spaces.
-const whatsappNumber = "91XXXXXXXXXX";
+const whatsappNumber = "919468090400";
 
 document.getElementById("whatsappLink").href =
   "https://wa.me/" + whatsappNumber +

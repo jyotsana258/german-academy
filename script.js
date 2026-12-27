@@ -1,3 +1,4 @@
+
 // MOBILE MENU
 const menuToggle = document.getElementById("menuToggle");
 const navigation = document.getElementById("navigation");
@@ -20,19 +21,21 @@ const openEnquiry = document.getElementById("openEnquiry");
 const closeEnquiry = document.getElementById("closeEnquiry");
 const enquiryPopup = document.getElementById("enquiryPopup");
 
+// OPEN POPUP
 if (openEnquiry && enquiryPopup) {
   openEnquiry.addEventListener("click", () => {
     enquiryPopup.classList.add("active");
   });
 }
 
+// CLOSE POPUP
 if (closeEnquiry && enquiryPopup) {
   closeEnquiry.addEventListener("click", () => {
     enquiryPopup.classList.remove("active");
   });
 }
 
-// CLOSE WHEN CLICKING OUTSIDE
+// CLICK OUTSIDE TO CLOSE
 if (enquiryPopup) {
   enquiryPopup.addEventListener("click", (event) => {
     if (event.target === enquiryPopup) {

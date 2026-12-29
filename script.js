@@ -1,5 +1,7 @@
 
 
+
+
 // MOBILE MENU
 const menuToggle = document.getElementById("menuToggle");
 const navigation = document.getElementById("navigation");
@@ -17,26 +19,28 @@ if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
 
-// AUTOMATIC ENROLLMENT POPUP
+// COURSE ENROLMENT POPUP
 const enquiryPopup = document.getElementById("enquiryPopup");
+const closeEnquiry = document.getElementById("closeEnquiry");
+const enrollButtons = document.querySelectorAll(".enroll-popup-btn");
 
 if (enquiryPopup) {
-  // Open automatically when website loads
-  enquiryPopup.classList.add("active");
-
-  // Close when clicking outside the popup
-  enquiryPopup.addEventListener("click", (event) => {
-    if (event.target === enquiryPopup) {
-      enquiryPopup.classList.remove("active");
-    }
+  enrollButtons.forEach(button => {
+    button.addEventListener("click", (event) => {
+      event.preventDefault();
+      enquiryPopup.classList.add("active");
+    });
   });
-
-  // Close button
-  const closeEnquiry = document.getElementById("closeEnquiry");
 
   if (closeEnquiry) {
     closeEnquiry.addEventListener("click", () => {
       enquiryPopup.classList.remove("active");
     });
   }
+
+  enquiryPopup.addEventListener("click", (event) => {
+    if (event.target === enquiryPopup) {
+      enquiryPopup.classList.remove("active");
+    }
+  });
 }

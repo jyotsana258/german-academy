@@ -639,6 +639,7 @@ h1 span, h2 span {
   }
 }
 
+
 /* MOBILE */
 
 @media (max-width: 760px) {
@@ -654,26 +655,55 @@ h1 span, h2 span {
 
   .menu-toggle {
     display: block;
+    position: relative;
+    z-index: 10001;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #171717;
   }
 
   .nav {
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-  right: 0;
-  width: 100%;
-  background: var(--white);
-  padding: 25px 5%;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 20px;
-  box-shadow: 0 15px 20px #00000012;
-  z-index: 999;
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background: #fffdf8;
+    padding: 25px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    z-index: 10000;
   }
 
   .nav.active {
-  display: flex;
+    display: flex !important;
+    visibility: visible;
+    opacity: 1;
+  }
+
+  .nav > a,
+  .courses-dropdown > a {
+    display: block;
+    width: 100%;
+    color: #171717;
+    font-size: 15px;
+  }
+
+  .courses-dropdown {
+    width: 100%;
+  }
+
+  .dropdown-menu {
+    position: static;
+    transform: none;
+    width: 100%;
+    box-shadow: none;
+    padding-left: 15px;
   }
 
   .hero {
@@ -695,7 +725,6 @@ h1 span, h2 span {
   .hero-buttons .btn {
     text-align: center;
   }
-
 
   .section {
     padding: 70px 7%;

@@ -1,7 +1,4 @@
 
-
-
-
 // MOBILE MENU
 const menuToggle = document.getElementById("menuToggle");
 const navigation = document.getElementById("navigation");

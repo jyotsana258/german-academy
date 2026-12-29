@@ -645,6 +645,7 @@ h1 span, h2 span {
   .header {
     padding: 14px 5%;
     min-height: 72px;
+    position: relative;
   }
 
   .logo {
@@ -656,21 +657,23 @@ h1 span, h2 span {
   }
 
   .nav {
-    display: none;
-    position: absolute;
-    top: 72px;
-    left: 0;
-    right: 0;
-    background: var(--white);
-    padding: 25px;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 20px;
-    box-shadow: 0 15px 20px #00000012;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: var(--white);
+  padding: 25px 5%;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 20px;
+  box-shadow: 0 15px 20px #00000012;
+  z-index: 999;
   }
 
   .nav.active {
-    display: flex;
+  display: flex;
   }
 
   .hero {

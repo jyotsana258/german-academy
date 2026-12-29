@@ -1,4 +1,5 @@
 
+
 // MOBILE MENU
 const menuToggle = document.getElementById("menuToggle");
 const navigation = document.getElementById("navigation");
@@ -16,35 +17,26 @@ if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
 
-// ENROLLMENT POPUP
+// AUTOMATIC ENROLLMENT POPUP
 const enquiryPopup = document.getElementById("enquiryPopup");
-const closeEnquiry = document.getElementById("closeEnquiry");
 
-// OPEN POPUP FROM BOTH BUTTONS
-const openEnquiryButtons = document.querySelectorAll(
-  ".open-enquiry, #openEnquiry"
-);
-
-openEnquiryButtons.forEach((button) => {
-  button.addEventListener("click", () => {
-    if (enquiryPopup) {
-      enquiryPopup.classList.add("active");
-    }
-  });
-});
-
-// CLOSE POPUP
-if (closeEnquiry && enquiryPopup) {
-  closeEnquiry.addEventListener("click", () => {
-    enquiryPopup.classList.remove("active");
-  });
-}
-
-// CLICK OUTSIDE TO CLOSE
 if (enquiryPopup) {
+  // Open automatically when website loads
+  enquiryPopup.classList.add("active");
+
+  // Close when clicking outside the popup
   enquiryPopup.addEventListener("click", (event) => {
     if (event.target === enquiryPopup) {
       enquiryPopup.classList.remove("active");
     }
   });
+
+  // Close button
+  const closeEnquiry = document.getElementById("closeEnquiry");
+
+  if (closeEnquiry) {
+    closeEnquiry.addEventListener("click", () => {
+      enquiryPopup.classList.remove("active");
+    });
+  }
 }

@@ -10,11 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-
 <header class="header">
   <a href="#home" class="logo">
     <span class="flag"><i></i><i></i><i></i></span>
@@ -104,6 +101,7 @@
     <div class="course-grid">
       <article class="course-card">
         <span class="level">LEVEL 01</span>
+        <img src="images/a1-course.jpg.jpeg" alt="German A1 Course" class="course-image">
         <h3>German A1</h3>
         <p class="course-subtitle">Beginner</p>
         <p>Start from the basics. Learn greetings, introductions, numbers and simple everyday expressions.</p>
@@ -111,6 +109,7 @@
       </article>
       <article class="course-card">
         <span class="level">LEVEL 02</span>
+        <img src="images/a2-course.jpg.jpeg" alt="German A2 Course" class="course-image">
         <h3>German A2</h3>
         <p class="course-subtitle">Elementary</p>
         <p>Expand your vocabulary and learn to communicate in familiar everyday situations.</p>
@@ -118,6 +117,7 @@
       </article>
       <article class="course-card">
         <span class="level">LEVEL 03</span>
+        <img src="images/b1-course.jpg.jpeg" alt="German B1 Course" class="course-image">
         <h3>German B1</h3>
         <p class="course-subtitle">Intermediate</p>
         <p>Improve your communication and express your thoughts on familiar topics.</p>
@@ -125,10 +125,17 @@
       </article>
       <article class="course-card">
         <span class="level">LEVEL 04</span>
+        <img src="images/b2-course.jpg.jpeg" alt="German B2 Course" class="course-image">
         <h3>German B2</h3>
         <p class="course-subtitle">Upper Intermediate</p>
         <p>Develop more advanced language skills for detailed conversations and discussions.</p>
         <a href="courses/b2.html">Explore B2 →</a>
+      </article>
+      <article class="course-card">
+        <span class="level">SPEAKING CLASSES</span>
+        <img src="images/speaking.jpg.jpeg" alt="SPEAKING Course" class="course-image">
+        <h3>B1 & B2 Speaking Classes</h3>
+        <a href="speaking.html">Explore SPEAKING CLASSES →</a>
       </article>
     </div>
   </section>
@@ -243,15 +250,59 @@
 </a>
 
 <footer class="footer">
-  <a href="#home" class="logo">German<span>Academy</span></a>
-  <p>Learn German. Discover New Possibilities.</p>
-  <div class="footer-links">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#courses">Courses</a>
-    <a href="contact.html">Contact</a>
+  <div class="footer-container">
+
+    <!-- COLUMN 1: BRAND -->
+    <div class="footer-column footer-brand">
+      <a href="#home" class="logo">
+        German<span>Academy</span>
+      </a>
+
+      <p>
+        Live language classes • German & Spoken German •
+        Interview-ready skills
+      </p>
+
+      <div class="footer-social">
+        <a href="https://www.instagram.com/german_with_tanik/"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://youtube.com/@german_with_tanik"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="YouTube">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- COLUMN 2: NAVIGATION -->
+    <div class="footer-column">
+      <h3>Navigation</h3>
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#about">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <!-- COLUMN 3: CONTACT -->
+    <div class="footer-column">
+      <h3>Contact & Enroll</h3>
+      <a href="https://wa.me/919468090400">WhatsApp: +91 94680 90400</a>
+      <a href="tel:+919518654461">Call: +91 95186 54461</a>
+      <a href="mailto:germanwithtanik@gmail.com">
+        Email Us
+      </a>
+      <a href="index.html#enquire">Enroll Now</a>
+    </div>
+
   </div>
-  <p>© <span id="year"></span> German Academy. All rights reserved.</p>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> German Academy. All rights reserved.</p>
+  </div>
 </footer>
 
 </body>

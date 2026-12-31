@@ -295,8 +295,7 @@
     </div>
 
     <div class="contact-enquiry-form">
-      <form action="https://formsubmit.co/germanwithtanik@gmail.com" method="POST">
-
+      <form onsubmit="sendEnquiryToWhatsApp(event, this)">
         <input type="hidden" name="_subject" value="New A1 Course Enquiry">
 
         <label>Full Name *</label>
@@ -332,51 +331,8 @@
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
-  
-<!-- ENROLMENT POPUP -->
-<div class="enquiry-popup" id="enquiryPopup">
-  <div class="enquiry-popup-content">
-
-    <button type="button" class="close-popup" id="closeEnquiry">&times;</button>
-
-    <div class="popup-heading">
-      <p class="eyebrow">YOUR GERMAN JOURNEY STARTS HERE</p>
-      <h2>Enrol or <span>Enquire</span></h2>
-      <p>Fill out the form and we'll get in touch with you.</p>
-    </div>
-
-    <div class="contact-enquiry-form">
-      <form class="popup-enquiry-form"
-      action="https://formsubmit.co/germanwithtanik@gmail.com"
-      method="POST">
-
-     <input type="hidden" name="_subject" value="New A1 Course Enquiry">
-
-        <label>Full Name *</label>
-        <input type="text" placeholder="Your full name" required>
-
-        <label>Phone Number *</label>
-        <input type="tel" placeholder="Your phone number" required>
-
-        <label>Email (Optional)</label>
-        <input type="email" placeholder="Your email address">
-
-        <label>Course Level</label>
-        <select>
-          <option value="">Select your course</option>
-          <option>A1 - Beginner</option>
-        </select>
-
-        <label>Message (Optional)</label>
-        <textarea rows="4" placeholder="How can we help you?"></textarea>
-
-        <button type="submit">Submit Enquiry →</button>
-
-      </form>
-    </div>
-
-  </div>
-</div>
+   
+<script src="../script.js"></script>
 
 </body>
 </html>

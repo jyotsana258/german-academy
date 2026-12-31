@@ -51,3 +51,28 @@ if (enquiryPopup) {
     }
   });
 }
+
+function sendEnquiryToWhatsApp(event, form) {
+    event.preventDefault();
+
+    const fields = Array.from(
+        form.querySelectorAll('input:not([type="hidden"]), select, textarea')
+    );
+
+    const values = fields.map(field => field.value.trim());
+
+    const [name, phone, email, course, message] = values;
+
+    const whatsappMessage =
+        `Course related Enquiry\n\n` +
+        `Name: ${name || "Not provided"}\n` +
+        `Phone: ${phone || "Not provided"}\n` +
+        `Email: ${email || "Not provided"}\n` +
+        `Course: ${course || "Not selected"}\n` +
+        `Message: ${message || "No message"}`;
+
+    const whatsappURL =
+        `https://wa.me/919468090400?text=${encodeURIComponent(whatsappMessage)}`;
+
+    window.open(whatsappURL, "_blank");
+}

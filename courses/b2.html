@@ -225,7 +225,7 @@
 
       <p class="enquiry-intro">
         Interested in learning German? Fill out the form and
-        we'll get in touch with you about our A1 course.
+        we'll get in touch with you about our B2 course.
       </p>
 
       <div class="enquiry-contact-item">
@@ -252,9 +252,8 @@
     </div>
 
     <div class="contact-enquiry-form">
-      <form action="https://formsubmit.co/germanwithtanik@gmail.com" method="POST">
-
-        <input type="hidden" name="_subject" value="New A1 Course Enquiry">
+      <form onsubmit="sendEnquiryToWhatsApp(event, this)">
+        <input type="hidden" name="_subject" value="New B2 Course Enquiry">
 
         <label>Full Name *</label>
         <input type="text" name="Full Name" placeholder="Your full name" required>
@@ -267,7 +266,7 @@
 
         <label>Course Level</label>
         <select name="Course Level">
-          <option value="A1 - Beginner" selected>A1 - Beginner</option>
+          <option value="B1 - Upper-intermediate" selected>B2 - Upper-intermediate</option>
         </select>
 
         <label>Message (Optional)</label>
@@ -292,4 +291,3 @@
 
 </body>
 </html>
-```
